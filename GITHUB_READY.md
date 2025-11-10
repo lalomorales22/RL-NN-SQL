@@ -160,7 +160,7 @@ The README includes **100+ future enhancement ideas** across:
 Before pushing to GitHub:
 
 - [ ] **Replace placeholder text** in README:
-  - [ ] Change `yourusername` to your GitHub username
+  - [ ] Change `lalomorales22` to your GitHub username
   - [ ] Update contact information
   - [ ] Add actual repository URLs
 
@@ -186,7 +186,7 @@ Before pushing to GitHub:
 
 - [ ] **Push to GitHub**:
   ```bash
-  git remote add origin https://github.com/yourusername/repo-name.git
+  git remote add origin https://github.com/lalomorales22/repo-name.git
   git branch -M main
   git push -u origin main
   ```

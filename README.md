@@ -90,7 +90,7 @@ Captures **EVERYTHING**:
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/RL-NN-SQL.git
+git clone https://github.com/lalomorales22/RL-NN-SQL.git
 cd RL-NN-SQL
 
 # Create virtual environment
@@ -388,7 +388,7 @@ We welcome contributions! Here's how you can help:
 
 ```bash
 # Clone your fork
-git clone https://github.com/yourusername/RL-NN-SQL.git
+git clone https://github.com/lalomorales22/RL-NN-SQL.git
 
 # Install dev dependencies
 pip install -r requirements-dev.txt
@@ -491,11 +491,11 @@ You are free to:
 
 ## 📧 Contact
 
-**Project Maintainer**: [@yourusername](https://github.com/yourusername)
+**Project Maintainer**: [@lalomorales22](https://github.com/lalomorales22)
 
-**Issues**: [GitHub Issues](https://github.com/yourusername/RL-NN-SQL/issues)
+**Issues**: [GitHub Issues](https://github.com/lalomorales22/RL-NN-SQL/issues)
 
-**Discussions**: [GitHub Discussions](https://github.com/yourusername/RL-NN-SQL/discussions)
+**Discussions**: [GitHub Discussions](https://github.com/lalomorales22/RL-NN-SQL/discussions)
 
 ---
 
@@ -511,8 +511,8 @@ If you find this project helpful, please consider giving it a star! ⭐
 
 *Watch. Learn. Evolve.* 🎮✨
 
-[Report Bug](https://github.com/yourusername/RL-NN-SQL/issues) ·
-[Request Feature](https://github.com/yourusername/RL-NN-SQL/issues) ·
-[Documentation](https://github.com/yourusername/RL-NN-SQL/wiki)
+[Report Bug](https://github.com/lalomorales22/RL-NN-SQL/issues) ·
+[Request Feature](https://github.com/lalomorales22/RL-NN-SQL/issues) ·
+[Documentation](https://github.com/lalomorales22/RL-NN-SQL/wiki)
 
 </div>
